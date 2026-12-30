@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">同一个 Fusion 效果的英文、简体中文与双语参数对照</title>
+  <desc id="desc">双重曝光效果的参数写回示例。英文 Matte Blur 对应遮罩模糊，双语写入时同一项保留两种文字。</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="0.55">
+      <stop stop-color="#162534"/><stop offset="1" stop-color="#102331"/>
+    </linearGradient>
+    <linearGradient id="choice" x2="1" y2="0">
+      <stop stop-color="#123541"/><stop offset="1" stop-color="#0c484c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="540" rx="26" fill="url(#base)"/>
+  <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <path d="M600 38V416" stroke="#354857" stroke-width="2"/>
+    <g font-size="23" font-weight="600">
+      <circle cx="54" cy="55" r="6.5" fill="#a3b8cc"/>
+      <text x="76" y="63" fill="#bdccda">翻译前 · 英文</text>
+      <circle cx="661" cy="55" r="6.5" fill="#4de6c7"/>
+      <text x="683" y="63" fill="#70e7d1">翻译后 · 简体中文</text>
+    </g>
+    <g fill="#f6fafc" font-size="34" font-weight="650">
+      <text x="46" y="122">mDrama Double Exposure</text>
+      <text x="654" y="122">mDrama 双重曝光</text>
+    </g>
+    <g stroke="#354857" fill="none" stroke-width="1.5">
+      <path d="M48 154H546M654 154H1152"/>
+    </g>
+    <g font-weight="600" font-size="27" fill="#97eedf">
+      <path d="m51 194 8 8 8-8m591 0 8 8 8-8" fill="none" stroke="#97eedf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="83" y="207">Effect Controls</text><text x="690" y="207">效果控制</text>
+    </g>
+    <g fill="#dce7f0" font-size="27">
+      <text x="84" y="257">Range</text><text x="691" y="257">范围</text>
+      <text x="84" y="305">Range Invert</text><text x="691" y="305">范围反转</text>
+      <text x="84" y="353">Matte Blur</text><text x="691" y="353">遮罩模糊</text>
+      <text x="84" y="401">Matte Gamma</text><text x="691" y="401">遮罩伽马</text>
+    </g>
+    <circle cx="600" cy="246" r="29" fill="#244650" stroke="#446772" stroke-width="1.5"/>
+    <path d="M588 246H612M602 236L612 246 602 256" stroke="#8bf4df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 442H1200V514Q1200 540 1174 540H26Q0 540 0 514Z" fill="url(#choice)"/>
+    <g fill="none" stroke="#73e7ce" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+      <rect x="48" y="477" width="27" height="27" rx="7"/>
+      <path d="m54 490 5 5 10-11"/>
+    </g>
+    <text x="92" y="500" font-size="26" font-weight="600" fill="#85efdb">双语写入</text>
+    <text x="600" y="500" text-anchor="middle" fill="#ffffff" font-size="29" font-weight="600">Matte Blur ｜ 遮罩模糊</text>
+  </g>
+</svg>
