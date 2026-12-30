@@ -4,15 +4,22 @@
 
 ## 安装前如何核对文件
 
-在 [Releases](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases) 中选择已发布的版本。把 Windows x64 安装程序和同名的 `.sha256` 文件下载到同一文件夹。以 V3.3.9 为例，在这个文件夹中打开 PowerShell，运行以下命令。
+在 [Releases](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases) 中选择已发布的版本。把 Windows x64 安装程序和同名的 `.sha256` 文件下载到同一文件夹。以 V3.4.0 为例，在这个文件夹中打开 PowerShell，运行以下命令。
 
 ```powershell
-$installer = '.\JHao-Plugin-Assistant-v3.3.9-win-x64.exe'
+$installer = '.\JHao-Plugin-Assistant-v3.4.0-win-x64.exe'
 $expected = (Get-Content -LiteralPath "$installer.sha256" -Raw).Trim().Split(' ')[0]
 (Get-FileHash -LiteralPath $installer -Algorithm SHA256).Hash -eq $expected
 ```
 
 结果为 `True` 表示文件摘要与校验文件一致。若为 `False`，请停止安装，检查文件版本和下载来源。安装包使用自签名证书，Windows 可能显示未知发布者。无需将附带的公钥证书导入受信任的根证书存储。
+
+## 从 GitHub 在线更新
+
+1. 启动后自动检查 GitHub，持续运行时每 6 小时再检查。发现新版本时，点击左下角版本号旁的「有新版本」。也可以在「关于」点「检查更新」，或打开「设置 → 软件更新」。后台检查不会下载更新文件。
+2. 看到新版本时点「下载更新」。离开该页或点「取消」会停止当前下载。网络受限时可稍后重试，或打开「查看发布页」。
+3. 保存助手里的设置，校验通过后点「更新并重启」。助手备份并替换程序文件，完成自检后自动重新打开。更新助手不会启动安装向导，也不会向插件写入翻译。若运行组件不匹配，页面会说明完整更新的下载大小，由你确认。
+4. 如果提示文件或证书校验失败，请重新检查版本并下载。仍然失败时请保留提示内容，在项目仓库反馈。
 
 ## 怎样选择翻译模型
 
@@ -33,7 +40,8 @@ $expected = (Get-Content -LiteralPath "$installer.sha256" -Raw).Trim().Split(' '
 
 | 当前状态 | 下一步 |
 | --- | --- |
-| 需读取参数 | 确认插件来源可信后，按提示读取参数，再检查可翻译的条目。 |
+| 需验证参数 | 译稿条数表示翻译进度。点「检测汉化」验证插件实际显示的参数，也可和其他插件一起批量读取。插件与内置版本不同，首次需确认加载，实测通过且相关文件和版本不变时会保留结果。 |
+| 需读取参数 | 单项点击读取，多选时点击「批量读取参数」。核对列表，只加载可信插件。可在底栏查看进度，失败原因见运行日志。 |
 | 参数待译 | 点参数数量，进入「未翻译」补译。品牌、型号等可选择保留原文。 |
 | 待写回 | 核对译稿，保存工程并退出达芬奇和 Fusion，再应用汉化。 |
 | 仅支持名称 / 仅可校对 | 以右侧列出的能力为准。只支持名称时，插件的参数和独立窗口可能仍为英文。 |
