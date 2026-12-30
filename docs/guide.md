@@ -4,15 +4,15 @@
 
 ## 安装前如何核对文件
 
-在 [Releases](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases) 中选择已发布的版本。把 Windows x64 安装程序和同名的 `.sha256` 文件下载到同一文件夹。以 V3.4.0 为例，在这个文件夹中打开 PowerShell，运行以下命令。
+[下载 V3.4.0 的 Windows 安装程序](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/download/v3.4.0/JHao-Plugin-Assistant-v3.4.0-win-x64.exe)，只需这一个文件。要核对下载是否完整，可在下载目录打开 PowerShell，运行以下命令。
 
 ```powershell
 $installer = '.\JHao-Plugin-Assistant-v3.4.0-win-x64.exe'
-$expected = (Get-Content -LiteralPath "$installer.sha256" -Raw).Trim().Split(' ')[0]
+$expected = '494c7b4db36a0c6fedaa9c8a4f669c7da266404f20f29d90f91e9baacc824f8b'
 (Get-FileHash -LiteralPath $installer -Algorithm SHA256).Hash -eq $expected
 ```
 
-结果为 `True` 表示文件摘要与校验文件一致。若为 `False`，请停止安装，检查文件版本和下载来源。安装包使用自签名证书，Windows 可能显示未知发布者。无需将附带的公钥证书导入受信任的根证书存储。
+结果为 `True` 表示安装程序与 [V3.4.0 发布页](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/tag/v3.4.0) 列出的 SHA-256 一致。若为 `False`，请停止安装，检查文件版本和下载来源。安装包使用自签名证书，Windows 可能显示未知发布者。
 
 ## 从 GitHub 在线更新
 

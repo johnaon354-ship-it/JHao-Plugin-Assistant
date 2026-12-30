@@ -1,5 +1,7 @@
 # JHao插件汉化助手 V3.4.0
 
+## [点击下载 Windows 安装程序（V3.4.0 · 64 位 · 541 MB）](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/download/v3.4.0/JHao-Plugin-Assistant-v3.4.0-win-x64.exe)
+
 **在 DaVinci Resolve 里用中文找效果，按英文教程调参数。**
 
 JHao插件汉化助手能扫描 Windows 上已安装的插件和模板，批量翻译效果名称、参数、分组和下拉选项。你可以先在本机校对译稿，再为支持的插件选择简体中文或英中双语。
@@ -60,7 +62,7 @@ JHao插件汉化助手能扫描 Windows 上已安装的插件和模板，批量�
 
 需要 **Windows x64** 和 **.NET Framework 4.8**。安装包不含第三方插件、授权或本地模型。
 
-1. **安装助手。** 在 [GitHub Releases](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases) 选择已发布的版本，下载以 `win-x64.exe` 结尾的安装程序和同名 `.sha256` 文件。[核对摘要](docs/guide.md#安装前如何核对文件)后运行安装程序。升级前请退出旧版助手。
+1. **安装助手。** [下载 Windows 安装程序](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/download/v3.4.0/JHao-Plugin-Assistant-v3.4.0-win-x64.exe)，只需这一个 `.exe` 文件。[核对摘要](docs/guide.md#安装前如何核对文件)后运行安装程序。升级前请退出旧版助手。
 2. **选择翻译方式。** 打开「设置 → 翻译模型」，选择本地模型或配置云端 API，然后保存。云端服务会收到待译文字，可能产生费用。
 3. **生成和校对译稿。** 在「插件库」点「扫描插件」和「检测汉化」，选中要处理的项目，点「生成汉化」。点击参数数量进入「译文校对」，补齐缺译或保留原文。
 4. **应用汉化。** 先备份工程，保存并退出达芬奇和 Fusion。需要英文对照时勾选「双语写入」，再点「应用汉化」。完成后重启达芬奇，重新添加效果检查名称、参数和选项。
