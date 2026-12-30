@@ -1,4 +1,4 @@
-# JHao插件汉化助手 V3.4.0
+# JHao插件汉化助手 V3.4.0（Windows 64 位）
 
 ## [点击下载 Windows 安装程序（V3.4.0 · 64 位 · 541 MB）](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/download/v3.4.0/JHao-Plugin-Assistant-v3.4.0-win-x64.exe)
 
