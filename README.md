@@ -8,7 +8,9 @@ JHao插件汉化助手能扫描 Windows 上已安装的插件和模板，批量�
 
 [翻译前后对比](#翻译前后对比) · [主要功能](#主要功能) · [安装与使用](#安装与使用) · [常见问题](docs/guide.md) · [版本说明](RELEASE_NOTES.md)
 
-![插件库中按类别浏览效果，查看中文译名、参数翻译进度和汉化状态](docs/images/library.png)
+[![JHao插件汉化助手 60 秒宣传片，点击下载视频](docs/images/promo-60s.png)](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/download/v3.4.0/JHao-Plugin-Assistant-60s.mp4)
+
+**[下载 60 秒宣传片](https://github.com/johnaon354-ship-it/JHao-Plugin-Assistant/releases/download/v3.4.0/JHao-Plugin-Assistant-60s.mp4)** · 1080p · 60 帧/秒 · MP4 · 64.7 MB
 
 ## 翻译前后对比
 
@@ -32,6 +34,8 @@ JHao插件汉化助手能扫描 Windows 上已安装的插件和模板，批量�
 ## 主要功能
 
 插件库按类别整理 OFX 效果、音频插件、调色插件和 LUT 预设。Fusion 内容还会细分为标题、效果、转场、生成器和节点。
+
+![插件库中按类别浏览效果，查看中文译名、参数翻译进度和汉化状态](docs/images/library.png)
 
 | 你想做什么 | 在助手中怎么做 |
 | --- | --- |
